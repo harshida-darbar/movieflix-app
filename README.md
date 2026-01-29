@@ -1,6 +1,6 @@
 #  MovieFlix - React Movie Search App
 
-A modern, responsive movie search application built with React and Vite, featuring a beautiful dark theme and glass morphism design.
+A modern, responsive movie search application built with React and Vite, featuring a beautiful dark theme.
 
 ## ✨ Features
 
