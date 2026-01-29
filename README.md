@@ -1,18 +1,18 @@
-# 🎬 MovieFlix - React Movie Search App
+#  MovieFlix - React Movie Search App
 
 A modern, responsive movie search application built with React and Vite, featuring a beautiful dark theme and glass morphism design.
 
 ## ✨ Features
 
-- **🔍 Movie Search**: Search for movies, TV series, and episodes using the OMDB API
-- **📅 Advanced Filters**: Filter by release year and content type
-- **❤️ Favorites System**: Add/remove movies from your favorites with local storage
-- **📱 Fully Responsive**: Works seamlessly on desktop, tablet, and mobile devices
-- **🎨 Modern UI**: Dark gradient theme with glass morphism effects
-- **⚡ Fast Performance**: Built with Vite for optimal performance
-- **🎭 Movie Details**: Detailed view with ratings, cast, plot, and more
+- ** Movie Search**: Search for movies, TV series, and episodes using the OMDB API
+- ** Advanced Filters**: Filter by release year and content type
+- ** Favorites System**: Add/remove movies from your favorites with local storage
+- ** Fully Responsive**: Works seamlessly on desktop, tablet, and mobile devices
+- ** Modern UI**: Dark gradient theme with glass morphism effects
+- ** Fast Performance**: Built with Vite for optimal performance
+- ** Movie Details**: Detailed view with ratings, cast, plot, and more
 
-## 🚀 Live Demo
+##  Live Demo
 
 [Add your deployed app link here]
 
